@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products — TechAndCo Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  
+</head> -->
+<head>
+  {% include 'head.html' %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/products.css') }}">
+</head>
+<body>
+ 
+  <!-- NAVBAR -->
+  <!-- <nav>
+    <a href="#" class="nav-brand">Tech<span>&</span>Co Hub</a>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#" class="active">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav> -->
+  {% include 'nav.html' %}
+ 
+  <!-- HERO -->
+  <!--<section class="hero">
+    <div class="hero-wrapper">
+      <h1 class="hero-title">Our <span>Products</span></h1>
+      <div class="hero-tag">What We Offer</div>
+      <p>From world-class skill training to a fully-equipped co-working space — everything you need to learn, build, and grow in Ilesa's tech community.</p>
+    </div>
+  </section> -->
+   <!-- Product Section -->
+   <section id="products" class="features section">
+     
+     <div class="container products-hero" data-aos="fade-up ">
+      <!-- Product Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Products</h2>
+        <p class="product-tag">What We Offer</p>
+
+        <p>From world-class skill training to a fully-equipped co-working space — everything you need to learn, build, and grow in Ilesa's tech community.</p>
+      </div><!-- End Section Title -->
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div>
+              <div class="product-label"><div class="dot"></div><span>Product 01</span></div>
+              <h1 class="product-title">Skill Training<br/>Programs</h1>
+            </div>
+
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div>
+                <p class="section-sub">Master in-demand tech skills with hands-on, instructor-led programs designed for beginners and professionals alike. Join a growing community of builders.</p>
+                <a href="#" class="btn-primary-hub">View All Programs <i class="bi bi-arrow-right"></i></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="250">
+            <div class="feature-number">01</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h4>Frontend Web Development</h4>
+              <p>Build modern websites and web apps with HTML, CSS, JavaScript, and popular frameworks. </p>
+              <div class="feature-tags">
+                <span class="tag">Html</span>
+                <span class="tag">Css</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Libraries</span>
+                <span class="tag">Frameworks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="300">
+            <div class="feature-number">02</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4>Backend Web Development</h4>
+              <p>Develop robust and scalable backend systems using languages like Python, PHP, or Node.js.</p>
+              <div class="feature-tags">
+                <span class="tag">Python</span>
+                <span class="tag">PHP</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Databases</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">03</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Mobile Development</h4>
+              <p>
+                Learn to create mobile applications for Android and iOS using frameworks like React Native or Flutter. Build apps that run smoothly on any device and reach a wide audience.
+              </p>
+              <div class="feature-tags">
+                <span class="tag">Android</span>
+                <span class="tag">iOS</span>
+                <span class="tag">React Native</span>
+                <span class="tag">Flutter</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">04</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Cybersecurity</h4>
+              <p>
+                Learn about protecting digital assets and maintaining the security of computer systems and networks. Gain skills in threat detection, risk assessment, and incident response.
+              </p>
+              <div class="feature-tags">
+                <span class="tag">Threat Detection</span>
+                <span class="tag">Risk Assessment</span>
+                <span class="tag">Incident Response</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">05</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Data Science with Python</h4>
+              <p>
+                Dive into data analysis, visualization, and machine learning using Python. Learn to extract insights from data and build predictive models to solve real-world problems.
+              </p>
+              <div class="feature-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Data Analysis</span>
+                <span class="tag">Machine Learning</span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">06</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Data Analytics</h4>
+              <p>
+                Learn to analyze and interpret complex data sets to make informed business decisions. Gain skills in data visualization, statistical analysis, and using tools like Excel, Power BI, and SQL.
+              </p>
+              <div class="feature-tags">
+                <span class="tag">Excel</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">SQL</span>
+              </div>
+            </div>
+          </div>
+
+         
+      </div>
+
+    </section><!-- /Features Section -->
+    
+
+ 
+  <!-- PRODUCT 1: SKILL TRAINING -->
+  <!-- <section class="section product-1">
+    <div class="product-1-header">
+      <div>
+        <div class="section-label"><div class="dot"></div><span>Product 01</span></div>
+        <h2 class="section-title">Skill Training<br/>Programs</h2>
+      </div>
+      <div>
+        <p class="section-sub">Master in-demand tech skills with hands-on, instructor-led programs designed for beginners and professionals alike. Join a growing community of builders.</p>
+        <a href="#" class="btn-primary-hub">View All Programs <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+ 
+    <div class="trainings-grid">
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-code-slash"></i></div>
+        <h4>Web Development</h4>
+        <p>Build modern websites and web apps with HTML, CSS, JavaScript, and popular frameworks.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-bar-chart-line"></i></div>
+        <h4>Data Analysis</h4>
+        <p>Turn raw data into actionable insights using Python, Excel, Power BI, and SQL.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-shield-lock"></i></div>
+        <h4>Cyber Security</h4>
+        <p>Learn to protect systems and networks from threats with real-world security practices.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-palette"></i></div>
+        <h4>UI/UX Design</h4>
+        <p>Design user-centered interfaces using Figma, design thinking, and prototyping techniques.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-megaphone"></i></div>
+        <h4>Digital Marketing</h4>
+        <p>Drive growth through SEO, social media strategy, content marketing, and analytics.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+      <div class="training-card">
+        <div class="card-icon"><i class="bi bi-cpu"></i></div>
+        <h4>AI & Prompt Engineering</h4>
+        <p>Learn to work with AI tools, build prompts effectively, and automate workflows.</p>
+        <i class="bi bi-arrow-up-right card-arrow"></i>
+      </div>
+ 
+    </div>
+  </section> -->
+ 
+  <!-- <div class="product-divider"></div> -->
+ 
+  <!-- PRODUCT 2: WORKSPACE -->
+  <!-- <section class="section product-2">
+    <div class="workspace-layout">
+ 
+      <div class="workspace-visual">
+        <div class="workspace-img-wrap">
+          <img src="https://techandcohub.com/assets/img/work.jpg" alt="TechAndCo Workspace" onerror="this.style.background='#1a2f5a'"/>
+        </div>
+        <div class="ws-badge">
+          <span class="big">340<span style="font-size:1.1rem">Mbps</span></span>
+          <span class="small">Starlink Internet</span>
+        </div>
+      </div>
+ 
+      <div class="workspace-info">
+        <div class="section-label"><div class="dot"></div><span>Product 02</span></div>
+        <h2 class="section-title">Co-Working<br/>Workspace</h2>
+        <p class="section-sub" style="margin-bottom:28px;">A productive, inspiring environment in the heart of Ilesa. Work alongside like-minded innovators in a space built for focus and collaboration.</p>
+ 
+        <div class="ws-perks">
+          <div class="perk-item">
+            <div class="perk-icon"><i class="bi bi-wifi"></i></div>
+            <div class="perk-text">
+              <h5>Blazing Fast Internet</h5>
+              <p>340 Mbps Starlink connection with 99.9% uptime — always online.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon"><i class="bi bi-lightning-charge"></i></div>
+            <div class="perk-text">
+              <h5>24/7 Power Supply</h5>
+              <p>Uninterrupted power so you never lose momentum on a project.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon"><i class="bi bi-people"></i></div>
+            <div class="perk-text">
+              <h5>Community & Collaboration</h5>
+              <p>Surround yourself with developers, designers, and entrepreneurs.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="btn-group">
+          <a href="#" class="btn-primary-hub">Get a Workspace <i class="bi bi-arrow-right"></i></a>
+          <a href="#" class="btn-outline-hub">Learn More</a>
+        </div>
+      </div>
+ 
+    </div>
+  </section>-->
+
+  <!-- PRODUCT 2: WORKSPACE -->
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+  <section class="section">
+    <div class="workspace-layout">
+ 
+      <div class="workspace-visual">
+        <div class="workspace-img-wrap">
+          <img src="{{url_for('static', filename='assets/img/work.jpg')}}" alt="TechAndCo Workspace" />
+        </div>
+        <div class="ws-badge">
+          <span class="big">340<span style="font-size:1.1rem">Mbps</span></span>
+          <span class="small">Starlink Internet</span>
+        </div>
+      </div>
+ 
+        <div class="workspace-info">
+          <div class="product-label"><div class="dot"></div><span>Product 02</span></div>
+          <h1 class="product-title">Co-Working<br/>Workspace</h1>
+          <p class="section-sub" style="margin-bottom:28px;">A productive, inspiring environment in the heart of Ilesa. Work alongside like-minded innovators in a space built for focus and collaboration.</p>
+  
+          <div class="ws-perks">
+            <div class="perk-item">
+              <div class="perk-icon"><i class="bi bi-wifi"></i></div>
+              <div class="perk-text">
+                <h5>Blazing Fast Internet</h5>
+                <p>340 Mbps Starlink connection with 99.9% uptime — always online.</p>
+              </div>
+            </div>
+            <div class="perk-item tabs-wrapper">
+              <div class="perk-icon"><i class="bi bi-lightning-charge"></i></div>
+              <div class="perk-text">
+                <h5>24/7 Power Supply</h5>
+                <p>Uninterrupted power so you never lose momentum on a project.</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon"><i class="bi bi-people"></i></div>
+              <div class="perk-text">
+                <h5>Community & Collaboration</h5>
+                <p>Surround yourself with developers, designers, and entrepreneurs.</p>
+              </div>
+            </div>
+          </div>
+  
+          <div class="btn-group">
+            <a href="#" class="btn-primary-hub">Get a Workspace <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn-outline-hub">Learn More</a>
+          </div>
+        </div>
+    </div>
+ 
+    </div>
+  </section>
+
+ 
+  <!-- FOOTER -->
+  {% include 'footer.html' %}
+ 
+</body>
+</html>

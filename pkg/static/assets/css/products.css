@@ -1,0 +1,156 @@
+:root {
+  --background-color: #040000; /* Background color for the entire website, including individual sections */
+  --default-color: #f8f8f8; /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #ffffff; /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #e59d02; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --surface-color: #191919; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+      --navy: #0b1a35;
+      --navy-mid: #122040;
+      --accent: #e8a020;
+      --accent-light: #f5c05a;
+      --white: #ffffff;
+      --off-white: #f5f6fa;
+      --muted: #8a97b0;
+      --card-bg: #ffffff;
+      --radius: 16px;
+    }
+ 
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.products-hero {
+      background: var(--surface-color);
+      /* color: var(--white); */
+      margin: 80px auto;
+      border-radius: 20px;
+      padding: 60px 40px;
+    }
+
+.product-tag {
+      display: inline-block;
+      background: rgba(232,160,32,0.15);
+      color: var(--accent);
+      font-family: 'Syne', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(232,160,32,0.3);
+    }
+
+    .product-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .product-label .dot {
+      width: 10px; height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .product-label span {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .product-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .product-sub {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 48px;
+    }
+
+  .workspace-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .workspace-visual {
+      position: relative;
+    }
+    .workspace-img-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: var(--navy-mid);
+      position: relative;
+    }
+    .workspace-img-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      opacity: 0.85;
+    }
+
+    .ws-badge {
+      position: absolute;
+      bottom: -20px; right: -20px;
+      background: var(--accent);
+      border-radius: 14px;
+      padding: 20px 24px;
+      box-shadow: 0 8px 32px rgba(232,160,32,0.35);
+    }
+    .ws-badge .big { 
+      font-family: 'Syne', sans-serif; 
+      font-size: 2rem; 
+      font-weight: 800; 
+      color: var(--navy); 
+      display: block; 
+      line-height: 1;
+    }
+    .ws-badge .small { font-size: 0.8rem; color: var(--navy); font-weight: 500; opacity: 0.75; }
+ 
+    .workspace-info { padding-top: 20px; }
+    .ws-perks {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .perk-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      /* background: transparent; */
+      background-color: var(--surface-color);
+      padding: 16px 20px;
+      border-radius: 12px;
+      /* border: 1.5px solid #e8ecf4; */
+    }
+    .perk-icon {
+      width: 38px; height: 38px;
+      background: rgba(232,160,32,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .perk-text h5 {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+    .perk-text p { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
+
+

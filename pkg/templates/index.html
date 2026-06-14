@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include 'head.html' %}
+</head>
+<body class="index-page">
+  {% include 'nav.html' %}
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-wrapper">
+
+          <div class="hero-main-content text-center">
+            <h1 class="hero-title" data-aos="zoom-in" data-aos-delay="200">
+              TechAndCo Hub offers membership management<br>
+              <span class="typed" data-typed-items="for co-working spaces, for tech training, for event and collaboration tools, for networking,and workshops"></span>
+            </h1>
+
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+              Our innovative platform empowers business support services for consulting and talent recruitment, and analytics insights for optimizing user engagement and resource utilization..
+            </p>
+
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+              <a href="#about" class="action-btn primary" style="background-color: yellow;">
+                <span class="text-black">Discover More Today</span>
+                <i class="bi bi-arrow-right text-black"></i>
+              </a>
+            
+            </div>
+
+            <div class="hero-image-showcase" data-aos="fade-up" data-aos-delay="500">
+              <div class="image-wrapper">
+                <img src="{{ url_for('static', filename='assets/img/top.jpg') }}" class="img-fluid" alt="Strategic Overview">
+                <div class="floating-card card-1" data-aos="fade-right" data-aos-delay="600">
+                  <div class="card-content">
+                    <div class="card-icon">
+                      <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <div class="card-info">
+                      <h4><span data-purecounter-start="0" data-purecounter-end="97" class="purecounter"></span>%</h4>
+                      <p>Success Benchmark</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="floating-card card-2" data-aos="fade-left" data-aos-delay="700">
+                  <div class="card-content">
+                    <div class="card-icon">
+                      <i class="bi bi-people"></i>
+                    </div>
+                    <div class="card-info">
+                      <h4><span data-purecounter-start="0" data-purecounter-end="800" class="purecounter"></span>+</h4>
+                      <p>Satisfied Clients</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center justify-content-between g-lg-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="image-wrapper">
+              <img src="{{ url_for('static', filename='assets/img/middle.jpg') }}" class="img-fluid rounded" alt="About Us Image">
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="content">
+              <h2 class="mb-4">Our Story</h2>
+              <h5 class="mb-4">At TechAndCo Hub, where innovation meets skills!</h5>
+
+              <p>
+                We’re your go-to platform for tech training and insights. From coding to digital marketing, we empower individuals with the skills to thrive in the digital age. 
+              </p>
+
+              <div class="features-list mt-5" data-aos="fade-up" data-aos-delay="400">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-award"></i>
+                      <h5>Excellence</h5>
+                      <p>Empowering the next generation of tech leaders</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-lightbulb"></i>
+                      <h5>Innovation</h5>
+                      <p>Unlock your potential. </p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-people"></i>
+                      <h5>Community</h5>
+                      <p>Connect, learn, and share insights with amazing minds.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-graph-up-arrow"></i>
+                      <h5>Growth</h5>
+                      <p>We're more than just a co-working space - we’re a hub for innovation, creativity, and growth.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5" data-aos="fade-up" data-aos-delay="600">
+                <a href="#contact" class="btn btn-primary me-3 text-black" style="background-color: yellow;">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Features</h2>
+        <p>Work, learn, and grow - with fast internet, reliable power, and a space built for productivity.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="intro-content">
+              <h2>Powerful workplace to accelerate growth</h2>
+              <p>Need a workspace that feels like home? Try TechAndCo Hub ilesa!
+                Enjoy unlimited internet and uninterrupted power supply.</p>
+              <div class="feature-stats">
+                <div class="stat-item">
+                  <span class="stat-number">99.9%</span>
+                  <span class="stat-label">Internet Uptime</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">24/7</span>
+                  <span class="stat-label">Power supply</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="intro-image">
+              <img src="{{ url_for('static', filename='assets/img/stats.jpg') }}" alt="Features" class="img-fluid">
+            </div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="250">
+            <div class="feature-number">01</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-cloud-arrow-up"></i>
+              </div>
+              <h4>Internet Fast Performance</h4>
+              <p>Enjoy unlimited internet and uninterrupted power supply. </p>
+              <div class="feature-tags">
+                <span class="tag">Speed</span>
+                <span class="tag">Optimization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="300">
+            <div class="feature-number">02</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4>Work Environment</h4>
+              <p>Looking for a productive and inspiring space to learn and work? TechAndCo Hub is your go-to destination in</p>
+              <div class="feature-tags">
+                <span class="tag">Secure</span>
+                <span class="tag">Protected</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">03</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Team Collaboration</h4>
+              <p>
+                Looking for a space to learn, work, and connect with like-minded innovators? TechAndCo Hub is the perfect spot for you! Whether you’re a developer, designer, or data analyst, we provide the right environment for creativity and productivity.
+              </p>
+              <div class="feature-tags">
+                <span class="tag">Teamwork</span>
+                <span class="tag">Sync</span>
+              </div>
+            </div>
+          </div>
+
+         
+      </div>
+
+    </section><!-- /Features Section -->
+
+    <!-- Features Tabs Section -->
+    <section id="features-tabs" class="features-tabs section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="tabs-wrapper">
+          <ul class="nav nav-tabs" data-aos="fade-up" data-aos-delay="100">
+
+            <li class="nav-item">
+              <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#features-tabs-tab-1">
+                <div class="tab-icon">
+                  <i class="bi bi-rocket-takeoff"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Innovation</h5>
+                  <span>Cutting-edge solutions</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tabs-tab-2">
+                <div class="tab-icon">
+                  <i class="bi bi-shield-fill-plus"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Workspaces</h5>
+                  <span>Better Work environment</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tabs-tab-3">
+                <div class="tab-icon">
+                  <i class="bi bi-lightning-charge"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Internet Performance</h5>
+                  <span>Blazing Fast Internet</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+          </ul>
+
+          <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="tab-pane fade active show" id="features-tabs-tab-1">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-rocket-takeoff"></i>
+                    </div>
+                    <h3>Innovation Excellence</h3>
+                    <p>We are building a tech community in ilesa, Join us today to learn, build and grow together.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Connecting with one another to discovering how tech can solve real-world problems</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>We explored, brainstormed, and strategized on bringing ideas to life.</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>The energy, creativity, and passion in the room were truly inspiring!</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="{{ url_for('static', filename='assets/img/in.jpg') }}" alt="Group of Innovators" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <div class="card-content">
+                          <span>Innovation</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+            <div class="tab-pane fade" id="features-tabs-tab-2">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-shield-shaded"></i>
+                    </div>
+                    <h3>Workspaces</h3>
+                    <p>We provide the perfect environment for you to work, create, and collaborate.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>From comfy workstations to high-speed internet powered by starlink</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>we’ve got everything you need to stay productive and inspired!</span>
+                      </div>
+                     
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="{{ url_for('static', filename='assets/img/work.jpg') }}" alt="Modern collaborative work environment with comfortable desks and a welcoming atmosphere" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-shield-check"></i>
+                        <div class="card-content">
+                          <span>Workspaces</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+            <div class="tab-pane fade" id="features-tabs-tab-3">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <h3>Internet Performance</h3>
+                    <p>Blazing Fast Internet at Tech&Co Hub!
+                      Speed matters — and we've got it covered with 340 Mbps and more!</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Whether you're working, learning</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Gaming, or streaming, our internet speed keeps you ahead</span>
+                      </div>
+                    </div>
+
+                    <div class="stats-row">
+                      <div class="stat-item">
+                        <div class="stat-number">340mps</div>
+                        <div class="stat-label">Speed</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Optimized</div>
+                      </div>
+                      
+                    </div>
+
+                    <a href="#" class="btn-primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="{{ url_for('static', filename='assets/img/speed.jpg') }}" alt="High-Speed Internet" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-speedometer2"></i>
+                        <div class="card-content">
+                          <span>Speed</span>
+                          <strong>Ultra Fast</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+           
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features Tabs Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>What we offer</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="intro-content" data-aos="fade-right" data-aos-delay="100">
+              <div class="section-badge mb-3" data-aos="zoom-in" data-aos-delay="50">
+                <i class="bi bi-star-fill"></i>
+                <span>WHAT WE DO</span>
+              </div>
+              <h2 class="section-heading mb-4">A hub for learning, a home for innovation</h2>
+              <p class="section-description mb-4">
+                Tech&Co Hub is your perfect place to learn, work, and grow! From tech training (data analytics, programming, design) to co-working space and networking, we’re your launchpad for success. A hub for learning, a home for innovation
+              </p>
+              <a href="#" class="cta-button" data-aos="fade-right" data-aos-delay="200">
+                Explore Our Work
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="150">
+              <img src="{{ url_for('static', filename='assets/img/internets.webp') }}" alt="Services" class="img-fluid">
+            </div>
+          </div>
+        </div>
+
+        <div class="services-grid mt-5">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>01</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">
+                    <a href="#">
+                    Transforming Ideas
+                    </a>
+                  </h5>
+                  <p class="service-description">
+                    We’re your go-to platform for tech training and insights.
+                  </p>
+                </div>
+              </div>
+            </div><!-- End Service Card -->
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>02</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">
+                    <a href="#">Strategic Planning</a>
+                  </h5>
+                  <p class="service-description">Comprehensive roadmaps that align technology solutions with your business objectives and market opportunities.</p>
+                </div>
+              </div>
+            </div><!-- End Service Card -->
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>03</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">
+                    <a href="#">Digital Marketing</a>
+                  </h5>
+                  <p class="service-description">Maximizing your online presence through targeted campaigns that drive engagement and convert visitors into loyal customers.</p>
+                </div>
+              </div>
+            </div><!-- End Service Card -->
+
+            
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+          <div class="col-lg-12 mb-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="contact-info-section">
+              <div class="info-header">
+                <h3>Connect With Us</h3>
+                </div>
+
+              <div class="contact-info-grid">
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="250">
+                  <div class="info-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <h5>Visit Our Office</h5>
+                    <p>Tech&Co Hub, UniIlesa, Ilesha, Nigeria</p>
+                  </div>
+                </div>
+
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="300">
+                  <div class="info-icon">
+                    <i class="bi bi-envelope-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <h5>Send Email</h5>
+                    <p>techandcohub@gmail.com</p>
+                  </div>
+                </div>
+
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="info-icon">
+                    <i class="bi bi-telephone-fill"></i>
+                  </div>
+                  <div class="info-content" telto="+2348132474502">
+                    <h5>Call Direct</h5>
+                    <p>+2348132474502</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="social-contact" data-aos="fade-up" data-aos-delay="450">
+                <h5>Follow Our Journey</h5>
+                <div class="social-icons">
+                  <a href="https://web.facebook.com/techandcohub" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+                  <a href="https://www.linkedin.com/company/techandcohub/posts/?feedView=all" target="_blank" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                  <a href="https://www.instagram.com/techandcohub/?e=b1301425-bb3e-4ca2-a2b8-8cd27f0ed769&g=5" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                  <a href="https://www.tiktok.com/@techandcohub" target="_blank" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="contact-form-wrapper">
+              <div class="form-header">
+                <h3>Send Us Message</h3>
+                <p>Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+              </div>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="mb-3">
+                  <label for="contactName" class="form-label">Full Name</label>
+                  <input type="text" name="name" class="form-control" id="contactName" placeholder="Enter your full name" required="">
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" name="email" id="contactEmail" placeholder="Enter your email address" required="">
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactPhone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" name="phone" id="contactPhone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactSubject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" name="subject" id="contactSubject" placeholder="Enter message subject" required="">
+                </div>
+
+                <div class="mb-4">
+                  <label for="contactMessage" class="form-label">Your Message</label>
+                  <textarea class="form-control message-textarea" name="message" id="contactMessage" rows="5" placeholder="Enter your message" required=""></textarea>
+                </div>
+
+                <div class="my-3">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                  <span>Send Message</span>
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </section><!-- /Contact Section -->
+
+  </main>
+
+   {% include 'footer.html' %}
+</body>
+
+</html>
