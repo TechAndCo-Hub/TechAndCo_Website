@@ -85,6 +85,21 @@
     .workspace-visual {
       position: relative;
     }
+
+    @media (max-width: 767px) {
+      .workspace-visual {
+        display: none;
+      }
+
+      .workspace-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .workspace-info {
+        width: 100%;
+      }
+    }
     .workspace-img-wrap {
       border-radius: 20px;
       overflow: hidden;

@@ -27,6 +27,20 @@
   --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
 
+
+:root{
+  /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+      --navy: #0b1a35;
+      --navy-mid: #122040;
+      --accent: #e8a020;
+      --accent-light: #f5c05a;
+      --white: #ffffff;
+      --off-white: #f5f6fa;
+      --muted: #8a97b0;
+      --card-bg: #ffffff;
+      --radius: 16px;
+}
+
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
   --nav-color: #f8f8f8;  /* The default color of the main navmenu links */
@@ -164,7 +178,11 @@ h6 {
   font-size: 30px;
   margin: 0;
   font-weight: 700;
-  color: var(--heading-color);
+  color: var(--accent-color);
+}
+
+.header .logo h1>span{
+  color: var(--heading-color)
 }
 
 .header .btn-getstarted,
@@ -600,13 +618,13 @@ h6 {
 
 .scroll-top i {
   font-size: 24px;
-  color: var(--contrast-color);
+  color: var(--navy);
   line-height: 0;
 }
 
 .scroll-top:hover {
-  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
-  color: var(--contrast-color);
+  background-color: color-mix(in srgb, var(--accent), transparent 20%);
+  color: var(--navy);
 }
 
 .scroll-top.active {
@@ -837,16 +855,16 @@ section,
 }
 
 .hero .hero-actions .action-btn.primary {
-  background: var(--accent-color);
-  color: var(--contrast-color);
-  border: 2px solid var(--accent-color);
+  background: var(--accent);
+  color: var(--navy);
+  border: 2px solid var(--accent);
 }
 
 .hero .hero-actions .action-btn.primary::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color), #8b5cf6 30%) 0%, var(--accent-color) 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent), #8b5cf6 30%) 0%, var(--accent) 100%);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -859,7 +877,7 @@ section,
 
 .hero .hero-actions .action-btn.primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent-color), transparent 60%);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent), transparent 60%);
 }
 
 .hero .hero-actions .action-btn.primary:hover::before {
@@ -901,7 +919,7 @@ section,
 
 .hero .hero-image-showcase .floating-card {
   position: absolute;
-  background: var(--surface-color);
+  background: var(--accent);
   border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
   border-radius: 15px;
   padding: 20px;
@@ -928,7 +946,7 @@ section,
 }
 
 .hero .hero-image-showcase .floating-card .card-content .card-icon {
-  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  background: color-mix(in srgb, var(--navy), transparent 90%);
   width: 50px;
   height: 50px;
   border-radius: 12px;
@@ -938,22 +956,23 @@ section,
 }
 
 .hero .hero-image-showcase .floating-card .card-content .card-icon i {
-  color: var(--accent-color);
+  color: var(--navy-mid);
   font-size: 20px;
 }
 
 .hero .hero-image-showcase .floating-card .card-content .card-info h4 {
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--heading-color);
+  color: var(--navy);
   margin: 0;
   line-height: 1;
 }
 
 .hero .hero-image-showcase .floating-card .card-content .card-info p {
   margin: 5px 0 0;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  color: color-mix(in srgb, var(--navy), transparent 40%);
   font-size: 0.85rem;
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -1300,7 +1319,8 @@ section,
 .features .feature-item .feature-content .feature-icon i {
   font-size: 32px;
   color: var(--contrast-color);
-  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), transparent 30%));
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent), transparent 30%));
+  color: var(--contrast-color);
   width: 70px;
   height: 70px;
   display: flex;
@@ -1308,7 +1328,7 @@ section,
   justify-content: center;
   border-radius: 16px;
   transition: all 0.3s ease;
-  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color), transparent 70%);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent), transparent 70%);
 }
 
 .features .feature-item .feature-content h4 {
@@ -1336,8 +1356,8 @@ section,
   font-size: 12px;
   font-weight: 600;
   padding: 6px 12px;
-  background: color-mix(in srgb, var(--accent-color), transparent 90%);
-  color: var(--accent-color);
+  background: color-mix(in srgb, var(--accent), transparent 90%);
+  color: var(--accent);
   border-radius: 20px;
   transition: all 0.3s ease;
 }
@@ -1359,11 +1379,12 @@ section,
 .features .feature-item:hover .feature-icon i {
   transform: scale(1.1) rotate(5deg);
   box-shadow: 0 12px 35px color-mix(in srgb, var(--accent-color), transparent 60%);
+  color: var(--navy);
 }
 
 .features .feature-item:hover .feature-tags .tag {
-  background: var(--accent-color);
-  color: var(--contrast-color);
+  background: var(--accent);
+  color: var(--navy);
 }
 
 @media (max-width: 991px) {
@@ -1573,7 +1594,7 @@ section,
 .features-tabs .nav-link:hover {
   transform: translateY(-3px);
   border-color: transparent;
-  box-shadow: 0 15px 40px color-mix(in srgb, var(--accent-color), transparent 70%);
+  box-shadow: 0 15px 40px color-mix(in srgb, var(--accent), transparent 70%);
 }
 
 .features-tabs .nav-link:hover::before {
@@ -1581,21 +1602,21 @@ section,
 }
 
 .features-tabs .nav-link:hover .tab-icon {
-  background: var(--contrast-color);
+  background: var(--navy);
   box-shadow: 0 8px 25px color-mix(in srgb, var(--default-color), transparent 80%);
 }
 
 .features-tabs .nav-link:hover .tab-icon i {
-  color: var(--accent-color);
+  color: var(--accent);
 }
 
 .features-tabs .nav-link:hover .tab-content h5,
 .features-tabs .nav-link:hover .tab-content span {
-  color: var(--contrast-color);
+  color: var(--navy);
 }
 
 .features-tabs .nav-link.active {
-  border-color: var(--accent-color);
+  border-color: var(--accent);
   box-shadow: 0 15px 40px color-mix(in srgb, var(--accent-color), transparent 70%);
 }
 
@@ -1604,16 +1625,16 @@ section,
 }
 
 .features-tabs .nav-link.active .tab-icon {
-  background: var(--contrast-color);
+  background: var(--navy);
 }
 
 .features-tabs .nav-link.active .tab-icon i {
-  color: var(--accent-color);
+  color: var(--accent);
 }
 
 .features-tabs .nav-link.active .tab-content h5,
 .features-tabs .nav-link.active .tab-content span {
-  color: var(--contrast-color);
+  color: var(--navy);
 }
 
 .features-tabs .tab-content .tab-pane {
@@ -1651,7 +1672,7 @@ section,
 
 .features-tabs .content-wrapper .icon-badge i {
   font-size: 30px;
-  color: var(--contrast-color);
+  color: var(--navy);
 }
 
 .features-tabs .content-wrapper h3 {
@@ -1697,7 +1718,7 @@ section,
 
 .features-tabs .content-wrapper .feature-grid .feature-item i {
   font-size: 16px;
-  color: var(--accent-color);
+  color: var(--accent);
   flex-shrink: 0;
 }
 
@@ -1744,8 +1765,8 @@ section,
 }
 
 .features-tabs .content-wrapper .btn-primary {
-  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), var(--heading-color) 20%));
-  color: var(--contrast-color);
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent), var(--heading-color) 20%));
+  color: var(--navy);
   padding: 15px 35px;
   border-radius: 50px;
   font-weight: 600;
@@ -1760,7 +1781,7 @@ section,
 
 .features-tabs .content-wrapper .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 15px 35px color-mix(in srgb, var(--accent-color), transparent 60%);
+  box-shadow: 0 15px 35px color-mix(in srgb, var(--accent), transparent 60%);
   color: var(--contrast-color);
 }
 
@@ -1797,7 +1818,7 @@ section,
   position: absolute;
   bottom: 30px;
   left: 30px;
-  background: var(--surface-color);
+  background: var(--accent);
   padding: 20px 25px;
   border-radius: 15px;
   display: flex;
@@ -1820,7 +1841,7 @@ section,
 
 .features-tabs .visual-content .floating-card i {
   font-size: 28px;
-  color: var(--accent-color);
+  color: var(--navy);
 }
 
 @media (max-width: 576px) {
@@ -1832,7 +1853,8 @@ section,
 .features-tabs .visual-content .floating-card .card-content span {
   display: block;
   font-size: 12px;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  /* color: color-mix(in srgb, var(--navy), transparent 40%); */
+  color: var(--navy-mid);
   text-transform: uppercase;
   letter-spacing: 1px;
   margin-bottom: 2px;
@@ -1842,7 +1864,7 @@ section,
   display: block;
   font-size: 16px;
   font-weight: 600;
-  color: var(--heading-color);
+  color: var(--navy-mid);
 }
 
 @media (max-width: 576px) {
@@ -1906,19 +1928,19 @@ section,
 
 .services .intro-content .cta-button {
   display: inline-block;
-  background: var(--accent-color);
-  color: var(--contrast-color);
+  background: var(--accent);
+  color: var(--navy);
   padding: 15px 35px;
   border-radius: 50px;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.3s ease;
-  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color), transparent 70%);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent), transparent 70%);
 }
 
 .services .intro-content .cta-button:hover {
-  background: color-mix(in srgb, var(--accent-color), black 10%);
-  color: var(--contrast-color);
+  background: color-mix(in srgb, var(--accent), black 10%);
+  color: var(--navy);
   transform: translateY(-3px);
   box-shadow: 0 12px 35px color-mix(in srgb, var(--accent-color), transparent 60%);
 }
@@ -1972,8 +1994,8 @@ section,
 }
 
 .services .services-grid .service-card:hover .card-number span {
-  background: var(--accent-color);
-  color: var(--contrast-color);
+  background: var(--accent);
+  color: var(--navy);
 }
 
 .services .services-grid .service-card .card-number {
@@ -2081,7 +2103,7 @@ section,
 }
 
 .call-to-action .features .feature-item i {
-  color: var(--accent-color);
+  color: var(--accent);
   font-size: 1.25rem;
 }
 
@@ -2104,19 +2126,19 @@ section,
 }
 
 .call-to-action .cta-buttons .btn.btn-primary:hover {
-  background-color: color-mix(in srgb, var(--accent-color), transparent 15%);
-  border-color: color-mix(in srgb, var(--accent-color), transparent 15%);
+  background-color: color-mix(in srgb, var(--accent), transparent 15%);
+  border-color: color-mix(in srgb, var(--accent), transparent 15%);
   transform: translateY(-2px);
 }
 
 .call-to-action .cta-buttons .btn.btn-outline {
-  border: 2px solid color-mix(in srgb, var(--accent-color), transparent 70%);
-  color: var(--accent-color);
+  border: 2px solid color-mix(in srgb, var(--accent), transparent 70%);
+  color: var(--accent);
 }
 
 .call-to-action .cta-buttons .btn.btn-outline:hover {
-  background-color: var(--accent-color);
-  border-color: var(--accent-color);
+  background-color: var(--accent);
+  border-color: var(--accent);
   color: var(--contrast-color);
   transform: translateY(-2px);
 }
@@ -3223,11 +3245,11 @@ section,
 }
 
 .contact .contact-info-section .info-item:hover .info-icon {
-  background-color: var(--accent-color);
+  background-color: var(--accent);
 }
 
 .contact .contact-info-section .info-item:hover .info-icon i {
-  color: var(--contrast-color);
+  color: var(--navy);
 }
 
 .contact .contact-info-section .info-item .info-icon {
@@ -3294,7 +3316,7 @@ section,
   height: 45px;
   border-radius: 50%;
   background-color: var(--surface-color);
-  color: var(--accent-color);
+  color: var(--accent);
   font-size: 18px;
   text-decoration: none;
   transition: all 0.3s ease;
@@ -3302,8 +3324,8 @@ section,
 }
 
 .contact .contact-info-section .social-contact .social-icons .social-icon:hover {
-  background-color: var(--accent-color);
-  color: var(--contrast-color);
+  background-color: var(--accent);
+  color: var(--navy);
   transform: translateY(-5px) scale(1.1);
   box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color), transparent 60%);
 }

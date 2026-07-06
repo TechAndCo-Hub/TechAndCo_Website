@@ -1,7 +1,7 @@
 
 {% macro render_logo() %}
 <a href="{{url_for('home')}}" class="logo d-flex align-items-center me-auto me-xl-0">
-  <h1 class="sitename">Techandcohub</h1>
+  <h1 class="sitename">Tech<span>and</span>cohub</h1>
 </a>
 {% endmacro %}
 
@@ -18,7 +18,7 @@
           <li><a href="/#about">About</a></li>
           <li><a href="/#features">Features</a></li>
           <li><a href="/#services">Services</a></li>
-          <li><a href="{{url_for('products')}}" class="{{'active' if request.path == '/products/' else ''}}">Products</a></li>
+          <li><a href="{{url_for('courses')}}" class="{{'active' if request.path == '/courses/' else ''}}">Our Courses</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
