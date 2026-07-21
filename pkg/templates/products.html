@@ -12,7 +12,7 @@
   {% include 'head.html' %}
   <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/products.css') }}">
 </head>
-<body>
+<body">
  
   <!-- NAVBAR -->
   <!-- <nav>
@@ -36,219 +36,231 @@
     </div>
   </section> -->
    <!-- Product Section -->
-   <section id="products" class="features section">
+  <section id="products" class="features section">
      
-     <div class="container mt-5" data-aos="fade-up ">
-      <!-- Product Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Our Courses</h2>
-        <p class="product-tag mb-4">What We Offer</p>
+    <!-- Product Title -->
+    <div class="container section-title mt-5" data-aos="fade-up">
+      <h2>Our Courses</h2>
+      <p class="product-tag">What We Offer</p>
+    </div><!-- End Product Title -->
 
-        <!--<p>From world-class skill training to a fully-equipped co-working space — everything you need to learn, build, and grow in Ilesa's tech community.</p>-->
-        <div class="container products-hero">
-          <p>From world-class skill training to a fully-equipped co-working space — everything you need to learn, build, and grow in Ilesa's tech community.</p>
-          <!-- Program Overview Details -->
-          <div class="row g-4 mb-5 text-white">
-            <!-- Pricing & Installments -->
-            <div class="col-md-12">
-              <div class=" h-100 p-4">
-                <h5 class="text-warning"><i class="bi bi-cash-coin"></i> Investment</h5>
-                <p class="mb-0">Affordable pricing structures for each path, with flexible **two-installment payment plans** available to ease your onboarding.</p>
-              </div>
-            </div>
-            
-            <!-- Duration & Schedule -->
-            <div class="col-md-4">
-              <div class="card h-100 bg-dark border-secondary p-4">
-                <h5 class="text-warning"><i class="bi bi-calendar3"></i> Duration & Tracks</h5>
-                <p class="mb-0">**3 to 6 Months** depending on the complexity of your track. Choose between our immersive Weekday intensives or flexible Weekend programs.</p>
-              </div>
-            </div>
+    <!--Intro Section-->
+    <div class="container products-hero mt-1" data-aos="fade-up">
+      <div class="intro-text">
+        <h2>Empowering Your Tech Journey at TechAndCo Hub</h2>
+        <p>At TechAndCo Hub, we believe that launching a high-income career in technology shouldn't cost a fortune. Located in the heart of Ilesa, our hub provides premium, instructor-led training tailored to help you transition from a consumer of technology to a creator.</p>
+        <p>Whether you are looking to write your first line of code or step up your existing technical skills, our programs are built around real-world applications and a highly supportive community. 
 
-            <!-- Hardware Requirements -->
-            <div class="col-md-4">
-              <div class="card h-100 bg-dark border-secondary p-4">
-                <h5 class="text-warning"><i class="bi bi-laptop"></i> Requirements</h5>
-                <p class="mb-0">A functional laptop, an open mind ready to unlearn and relearn, and an unyielding passion for solving complex real-world problems.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div><!-- End Section Title -->
+        <a href="#courses_cards" class="px-3">View All Programs <i class="bi bi-arrow-right"></i></a>
+        </p>
       </div>
-    </section><!-- /Features Section -->
-
-    <!-- Product 1: Skill Training -->
-    <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-      <div class="row align-items-center mb-5">
-        <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
-          <div>
-            <div class="product-label"><div class="dot"></div><span>Product 01</span></div>
-            <h1 class="product-title">Skill Training<br/>Programs</h1>
-          </div>
-
+      <!-- Why Train with us -->
+      <div class="row training-info">
+        <div class="col-md-6">
+          <h4>💡 Why Train With Us?</h4>
+          <ul>
+            <li><span>Affordable Quality (₦60,000 – ₦150,000):</span> We keep our tuition competitive and accessible. To make onboarding stress-free, we offer flexible two-installment payment options for all our training tracks.</li>
+            <li><span>Structured 12-Week Timeline:</span> Every single program at TechAndCo Hub runs for an immersive 12 weeks. This timeline is carefully engineered to pack comprehensive, hands-on learning into a focused timeframe without wasting your days.</li>
+            <li><span>The Hub Advantage:</span> Your training gives you access to a premium ecosystem. Accelerate your projects using our 340 Mbps Starlink internet connection and skip the disruptions with our reliable 24/7 uninterrupted power supply</li>
+          </ul>
         </div>
-        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-          <div>
-              <p class="section-sub">Master in-demand tech skills with hands-on, instructor-led programs designed for beginners and professionals alike. Join a growing community of builders.</p>
-              <a href="#" >View All Programs <i class="bi bi-arrow-right"></i></a>
-            </div>
+        <div class="col-md-6">
+          <h4>🎯 Who Is This For?</h4>
+          <p>Our curriculum is intentionally designed to welcome minds from all professional backgrounds:</p>
+          <ul>
+            <li><span>Absolute Beginners:</span> No prior coding or tech exposure? No problem. We start entirely from scratch.</li>
+            <li><span>Recent Graduates:</span> If you're a recent graduate looking to enter the tech industry, our programs provide the skills and knowledge you need to succeed.</li>
+            <li><span>Career Switchers:</span> Professionals looking to cleanly pivot out of their current industries and into the lucrative global tech market.</li>
+            <li><span>Practicing Professionals:</span> Existing developers or analysts looking to patch knowledge gaps, adopt modern standards, and master new frameworks.</li>
+          </ul>
+        </div>
+        <div class="col-md-6 offset-md-3 text-center">
+          <div class="centered-left-content">
+            <h4>💻 What You Need to Bring (Prerequisites)</h4>
+            <p>We don't care about your academic degree; we care about your drive. All we look for is:</p>
+            <ol>
+              <li>A functioning laptop to write your code and build your projects.</li>
+              <li>An open mindset ready to unlearn, relearn, and solve complex problems.</li>
+              <li>The commitment to show up, practice daily, and build alongside our mentors.</li>
+            </ol>
+          </div>
         </div>
       </div>
-
-      <div class="features-grid">
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="250">
-          <div class="feature-number">01</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-code-slash"></i>
-            </div>
-            <h4>Frontend Web Development</h4>
-            <p>Build modern websites and web apps with HTML, CSS, JavaScript, and popular frameworks. </p>
-            <div class="feature-tags">
-              <span class="tag">Html</span>
-              <span class="tag">Css</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Libraries</span>
-              <span class="tag">Frameworks</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Frontend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Frontend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="300">
-          <div class="feature-number">02</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-server"></i>
-            </div>
-            <h4>Backend Web Development</h4>
-            <p>Develop robust and scalable backend systems using languages like Python, PHP, or Node.js.</p>
-            <div class="feature-tags">
-              <span class="tag">Python</span>
-              <span class="tag">PHP</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">Databases</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Backend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Backend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
-          <div class="feature-number">03</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-phone-fill"></i>
-            </div>
-            <h4>Mobile Development</h4>
-            <p>
-              Learn to create mobile applications for Android and iOS using frameworks like React Native or Flutter. Build apps that run smoothly on any device and reach a wide audience.
-            </p>
-            <div class="feature-tags">
-              <span class="tag">Android</span>
-              <span class="tag">iOS</span>
-              <span class="tag">React Native</span>
-              <span class="tag">Flutter</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Mobile Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Mobile Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-            </div>  
-          </div>
-        </div>
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
-          <div class="feature-number">04</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-shield-fill-check"></i>
-            </div>
-            <h4>Cybersecurity</h4>
-            <p>
-              Learn about protecting digital assets and maintaining the security of computer systems and networks. Gain skills in threat detection, risk assessment, and incident response.
-            </p>
-            <div class="feature-tags">
-              <span class="tag">Threat Detection</span>
-              <span class="tag">Risk Assessment</span>
-              <span class="tag">Incident Response</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Cybersecurity" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Cybersecurity" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-            </div>
-          </div>
-        </div>
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
-          <div class="feature-number">05</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-bar-chart-fill"></i>
-            </div>
-            <h4>Data Science with Python</h4>
-            <p>
-              Dive into data analysis, visualization, and machine learning using Python. Learn to extract insights from data and build predictive models to solve real-world problems.
-            </p>
-            <div class="feature-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Data Analysis</span>
-              <span class="tag">Machine Learning</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Data Science with Python" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Data Science with Python" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-            </div>
-          </div>
-        </div>
-        <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
-          <div class="feature-number">06</div>
-          <div class="feature-content">
-            <div class="feature-icon">
-              <i class="bi bi-graph-up"></i>
-            </div>
-            <h4>Data Analytics</h4>
-            <p>
-              Learn to analyze and interpret complex data sets to make informed business decisions. Gain skills in data visualization, statistical analysis, and using tools like Excel, Power BI, and SQL.
-            </p>
-            <div class="feature-tags">
-              <span class="tag">Excel</span>
-              <span class="tag">Power BI</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Data Visualization</span>
-            </div>
-            <hr>
-            <div class="mt-3 text-center gap-3 d-flex justify-content-center">
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Data Analytics" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
-              <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
-              data-course="Data Analytics" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
-            </div>
-          </div>
-        </div>
-
-       
     </div>
+
+      
+  </section><!-- /Features Section -->
+
+  <!-- Product/Courses Section & Cards-->
+  <div id="courses_cards" class="container features section" data-aos="fade-up" data-aos-delay="100">
+
+    <div class="row align-items-center mb-5">
+      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+        <div>
+          <div class="product-label"><div class="dot"></div><span>Product 01</span></div>
+          <h1 class="product-title">Skill Training<br/>Programs</h1>
+        </div>
+
+      </div>
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+        <div>
+            <p class="section-sub">Master in-demand tech skills with hands-on, instructor-led programs designed for beginners and professionals alike. Join a growing community of builders.</p>
+          </div>
+      </div>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="250">
+        <div class="feature-number">₦75,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <h4>Frontend Web Development</h4>
+          <p>Build modern websites and web apps with HTML, CSS, JavaScript, and popular frameworks. </p>
+          <div class="feature-tags">
+            <span class="tag">Html</span>
+            <span class="tag">Css</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Libraries</span>
+            <span class="tag">Frameworks</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Frontend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Frontend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="300">
+        <div class="feature-number">₦75,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-server"></i>
+          </div>
+          <h4>Backend Web Development</h4>
+          <p>Develop robust and scalable backend systems using languages like Python, PHP, or Node.js.</p>
+          <div class="feature-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Databases</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Backend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Backend Web Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+        <div class="feature-number">₦100,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-phone-fill"></i>
+          </div>
+          <h4>Mobile App Development</h4>
+          <p>
+            Learn to create mobile applications for Android and iOS using frameworks like React Native or Flutter. Build apps that run smoothly on any device and reach a wide audience.
+          </p>
+          <div class="feature-tags">
+            <span class="tag">Android</span>
+            <span class="tag">iOS</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Flutter</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Mobile App Development" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Mobile App Development" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+          </div>  
+        </div>
+      </div>
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+        <div class="feature-number">₦150,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-shield-fill-check"></i>
+          </div>
+          <h4>Cybersecurity</h4>
+          <p>
+            Learn about protecting digital assets and maintaining the security of computer systems and networks. Gain skills in threat detection, risk assessment, and incident response.
+          </p>
+          <div class="feature-tags">
+            <span class="tag">Threat Detection</span>
+            <span class="tag">Risk Assessment</span>
+            <span class="tag">Incident Response</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Cybersecurity" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Cybersecurity" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+        <div class="feature-number">₦70,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-bar-chart-fill"></i>
+          </div>
+          <h4>Data Science with Python</h4>
+          <p>
+            Dive into data analysis, visualization, and machine learning using Python. Learn to extract insights from data and build predictive models to solve real-world problems.
+          </p>
+          <div class="feature-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Data Science with Python" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Data Science with Python" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+        <div class="feature-number">₦60,000</div>
+        <div class="feature-content">
+          <div class="feature-icon">
+            <i class="bi bi-graph-up"></i>
+          </div>
+          <h4>Data Analytics</h4>
+          <p>
+            Learn to analyze and interpret complex data sets to make informed business decisions. Gain skills in data visualization, statistical analysis, and using tools like Excel, Power BI, and SQL.
+          </p>
+          <div class="feature-tags">
+            <span class="tag">Excel</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Data Visualization</span>
+          </div>
+          <hr>
+          <div class="mt-3 text-center gap-3 d-flex justify-content-center">
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Data Analytics" style="background-color: #e8a020; color: #0b1a35; border: none;">View Curriculum <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn btn-primary me-3 register-btn" data-bs-toggle="modal" data-bs-target="#registrationModal"
+            data-course="Data Analytics" style="background-color: #e8a020; color: #0b1a35; border: none;">Apply Now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+  </div>
     
 
  
@@ -422,7 +434,9 @@
 
  
   <!-- FOOTER -->
-  {% include 'footer.html' %}
+   <div>
+     {% include 'footer.html' %}
+   </div>
  
 
 
@@ -437,7 +451,7 @@
       <!--<div class="modal-header">-->
       <div class="modal-header border-secondary">
         <!--<h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>-->
-        <h2 class="modal-title" id="registrationModalLabel">Apply for <span id="dynamicCourseName" class="text-warning">Course</span></h2>
+        <h2 class="modal-title" id="registrationModalLabel">Apply for <span id="dynamicCourseName" class="text-warning">Course</span> Program</h2>
         <!--<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>-->
         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
@@ -454,8 +468,11 @@
           <div class="col-md-12">
             <label for="inputCourse" class="form-label">Course<span class="text-danger">*</span></label>
             <input type="text" class="form-control" id="inputCourse" value="" readonly>
-            <!-- <input type="hidden" id="hiddenCourseInput" name="course"> -->
           </div>
+          <!--<div class="col-md-12">
+            <label for="inputCoursePrice" class="form-label">Tuition Fee</label>
+            <input type="text" class="form-control" id="inputCoursePrice" value="" readonly>
+          </div>-->
           <div class="col-md-6">
             <label for="inputPhone" class="form-label">Phone<span class="text-danger">*</span></label>
             <input type="tel" class="form-control" id="inputPhone">
@@ -490,8 +507,9 @@
             <textarea style="resize: none;" class="form-control" id="inputIntention" rows="3" placeholder="Please describe your intentions..." ></textarea>
           </div>
           <fieldset class="col-md-12">
-            <legend style="font-size: 17px">If selected, will you be able to pay the {amount} tuition fees?</legend>
-            <div class="d-flex gap-3">
+            <legend style="font-size: 17px">If selected, will you be able to pay the <span id="tuitionAmountText" class="fw-bold">₦0</span> tuition fees?</legend>
+            
+            <div class="d-flex gap-3 mt-3">
               <div class="form-check">
                 <input class="form-check-input" type="radio" name="gridRadios" id="tuition1" value="option1" checked>
                 <label class="form-check-label" for="tuition1">
@@ -517,23 +535,6 @@
 </div>
 
 
-<script>
-  const registrationModal = document.getElementById('registrationModal');
-
-  registrationModal.addEventListener('show.bs.modal', function (event) {
-  // Button that triggered the modal
-  const button = event.relatedTarget;
-  
-  // Extract info from data-course attribute
-  const courseName = button.getAttribute('data-course');
-  
-  // Update the modal's dynamic title text and hidden input value
-  const dynamicTitle = registrationModal.querySelector('#dynamicCourseName');
-  const hiddenInput = registrationModal.querySelector('#hiddenCourseInput');
-  
-  dynamicTitle.textContent = courseName;
-  hiddenInput.value = courseName;
-});
-</script>
+<script src="{{ url_for('static', filename='assets/js/product.js') }}"></script>
 </body>
 </html>
