@@ -633,6 +633,48 @@ h6 {
   bottom: 15px;
 }
 
+.whatsapp-btn {
+  position: fixed;
+  right: 15px;
+  bottom: 75px;
+  z-index: 99999;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #ffffff;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  animation: whatsapp-bounce 2.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.whatsapp-btn i {
+  font-size: 22px;
+}
+
+.whatsapp-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  background-color: #1ebe5b;
+}
+
+@keyframes whatsapp-bounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  20% {
+    transform: translateY(-6px) scale(1.03);
+  }
+  40% {
+    transform: translateY(0) scale(0.98);
+  }
+  60% {
+    transform: translateY(-4px) scale(1.02);
+  }
+  80% {
+    transform: translateY(0) scale(1);
+  }
+}
+
 /*--------------------------------------------------------------
 # Disable aos animation delay on mobile devices
 --------------------------------------------------------------*/

@@ -279,4 +279,62 @@
     }
     .perk-text p { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
 
+    /* Accordion background overrides */
+    .accordion .accordion-item {
+      background-color: #e89f20a6 !important;
+      border: none !important;
+      border-radius: 16px !important;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+
+    .accordion .accordion-button {
+      background-color: #e89f20a6 !important;
+      color: var(--off-white) !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    .accordion .accordion-button:not(.collapsed) {
+      background-color: rgba(232, 160, 32, 0.18) !important;
+      color: var(--off-white) !important;
+    }
+
+    .accordion .accordion-button::after {
+      filter: brightness(0.95);
+    }
+
+    .accordion .accordion-body {
+      background-color: rgba(232, 160, 32, 0.18) !important;
+      color: var(--off-white) !important;
+    }
+
+    @media (min-width: 992px) {
+      .modal-dialog.modal-dialog-centered.modal-lg {
+        max-width: 920px;
+      }
+
+      #curriculumModal .modal-content {
+        padding: 1.5rem;
+      }
+
+      #curriculumModal .modal-title {
+        font-size: clamp(2rem, 2vw, 2.4rem);
+      }
+
+      #curriculumModal .modal-body,
+      #curriculumModal .accordion-button,
+      #curriculumModal .accordion-body {
+        font-size: 1.25rem;
+      }
+
+      #curriculumModal .accordion-button {
+        padding: 1.1rem 1.4rem;
+      }
+
+      #curriculumModal .accordion-body {
+        padding: 1.25rem 1.4rem;
+      }
+    }
+
 
