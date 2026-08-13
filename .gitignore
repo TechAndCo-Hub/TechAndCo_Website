@@ -25,7 +25,10 @@ build/
 *.egg
 
 # Flask & Database
-migrations/
+# NOTE: migrations/ is intentionally NOT listed here — Flask-Migrate/Alembic
+# migration scripts must be committed to git so every environment (teammates,
+# staging, production) applies the same schema history. Only the local
+# database *data* files below are ignored.
 *.db
 *.sqlite
 *.sqlite3
