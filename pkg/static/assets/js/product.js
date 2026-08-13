@@ -139,12 +139,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const priceText = card?.querySelector('.feature-number')?.textContent.trim() || '₦0';
 
       const dynamicTitle = registrationModal.querySelector('#dynamicCourseName');
-      const courseInput = registrationModal.querySelector('#inputCourse');
+      const visibleCourseInput = registrationModal.querySelector('#inputCourse');
+      const hiddenCourseInput = registrationModal.querySelector('#hiddenCourseInput');
       const priceInput = registrationModal.querySelector('#inputCoursePrice');
       const tuitionText = registrationModal.querySelector('#tuitionAmountText');
 
       if (dynamicTitle) dynamicTitle.textContent = courseName;
-      if (courseInput) courseInput.value = courseName;
+      if (visibleCourseInput) visibleCourseInput.value = courseName;
+      if (hiddenCourseInput) hiddenCourseInput.value = courseName;
       if (priceInput) priceInput.value = priceText;
       if (tuitionText) tuitionText.textContent = priceText;
     });

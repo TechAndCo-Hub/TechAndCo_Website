@@ -2,11 +2,37 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <!-- TITLE -->
   <title>{% block title %}TechAndCo Hub{% endblock %}</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-  <!-- Favicons -->
-  <link href="{{ url_for('static', filename='assets/img/favicon.png') }}" rel="icon">
-  <link href="{{ url_for('static', filename='assets/img/apple-touch-icon.png') }}" rel="apple-touch-icon">
+  
+  <!-- Primary SEO Tags -->
+  <meta name="description" content="Master in-demand tech skills at TechAndCo Hub, Ilesa. 12-week practical courses with 24/7 power, 340 Mbps internet, and co-working workspace available!">
+  <meta name="keywords" content="TechAndCo Hub, Tech Training Ilesa, Co-working space Ilesa, 24/7 power workspace, Web Development course Osun State, Data Analytics training, Software Engineering Nigeria, Software Development Agency, Hire Web Developers, Online Tech Training, Physical Coding Bootcamp, Remote Tech Courses">
+  <meta name="author" content="TechAndCo Hub">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical URL (Prevents duplicate content issues) -->
+  <link rel="canonical" href="https://techandcohub.com/courses/">
+
+  <!-- Open Graph / Facebook / WhatsApp Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://techandcohub.com/courses/">
+  <meta property="og:title" content="Empower Your Tech Journey at TechAndCo Hub">
+  <meta property="og:description" content="Join TechAndCo Hub in Ilesa! Get practical tech training in Web Dev, Data Analytics & Cybersecurity. Enjoy our 24/7 power supply, 340 Mbps Starlink internet & co-working space.">
+  <meta property="og:image" content="{{ url_for('static', filename='assets/img/in.jpg', _external=True) }}">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://techandcohub.com/courses/">
+  <meta name="twitter:title" content="TechAndCo Hub - Hands-on Tech Training in Ilesa">
+  <meta name="twitter:description" content="Join our 12-week immersive tech training. Master high-income skills with expert guidance and flexible payment plans.">
+  <meta name="twitter:image" content="{{ url_for('static', filename='assets/img/in.jpg', _external=True) }}">
+
+  <!-- Favicons and App Icons -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='assets/img/favicon_io/favicon.ico') }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='assets/img/favicon_io/apple-touch-icon.png') }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='assets/img/favicon_io/favicon-32x32.png') }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='assets/img/favicon_io/favicon-16x16.png') }}">
+  <link rel="manifest" href="{{ url_for('static', filename='assets/img/favicon_io/site.webmanifest') }}">
+
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
@@ -19,3 +45,109 @@
   <link href="{{ url_for('static', filename='assets/vendor/swiper/swiper-bundle.min.css') }}" rel="stylesheet">
   <!-- Template Main CSS File -->
   <link href="{{ url_for('static', filename='assets/css/main.css') }}" rel="stylesheet">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "ProfessionalService", "EducationalOrganization", "CoWorkingSpace"],
+      "name": "TechAndCo Hub",
+      "url": "https://techandcohub.com",
+      "logo": "https://techandcohub.com/static/assets/img/log.jpg",
+      "description": "TechAndCo Hub in Ilesa is a technology ecosystem offering professional digital services, software development, modern co-working space with 24/7 power & 340 Mbps internet, and hands-on skill training programs.",
+      "telephone": "+2348109444509",
+      "priceRange": "₦60,000 - ₦150,000",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Worldwide"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Nigeria"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ilesa",
+        "addressRegion": "Osun State",
+        "addressCountry": "NG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "7.6298", 
+        "longitude": "4.7412"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "TechAndCo Hub Services & Programs",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Skill Training Programs",
+            "itemListElement": [
+              {
+                "@type": "Course",
+                "name": "Frontend Web Development",
+                "description": "12-week hands-on training covering HTML, CSS, JavaScript, React, and Bootstrap."
+              },
+              {
+                "@type": "Course",
+                "name": "Backend Web Development",
+                "description": "12-week program covering Python/PHP, OOP, and relational/non-relational databases,..."
+              },
+              {
+                "@type": "Course",
+                "name": "Cybersecurity",
+                "description": "Practical training in network security, threat detection..."
+              },
+              {
+                "@type": "Course",
+                "name": "Data Analytics",
+                "description": "Practical training in Excel, SQL, and Power BI."
+              },
+              {
+                "@type": "Course",
+                "name": "Mobile Development",
+                "description": "Hands-on training in building mobile applications for Android and iOS platforms."
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Co-Working Workspace",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Co-Working Desk Space",
+                  "description": "Shared workspace with 340 Mbps Starlink internet and 24/7 uninterrupted power supply."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Dev Studio & Client Gigs",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Software & Web Development Agency",
+                  "description": "Custom software development, web applications, mobile apps, and technical consultation for corporate clients."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sameAs": [
+        "https://facebook.com/techandcohub",
+        "https://instagram.com/techandcohub",
+        "https://tiktok.com/@techandcohub",
+        "https://twitter.com/techandcohub",
+        "https://linkedin.com/company/techandcohub"
+      ]
+    }
+  </script>

@@ -437,9 +437,6 @@
    <div>
      {% include 'footer.html' %}
    </div>
- 
-
-
 
   <!-- Modal -->
 <!--<div class="modal fade" aria-labelledby="staticBackdropLabel" aria-hidden="true">-->
@@ -457,33 +454,21 @@
       </div>
       <div class="modal-body">
 
-        <!-- Flash messages for success or error feedback using Jinja2 -->
-        {% with messages = get_flashed_messages(with_categories=true) %}
-          {% if messages %}
-            {% for category, message in messages %}
-              <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
-                {{ message }}
-                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-              </div>
-            {% endfor %}
-          {% endif %}
-        {% endwith %}
-
-        <form action="{{ url_for('register') }}" method="POST" class="row g-3">
+        <form action="{{ url_for('register') }}" method="POST" class="row g-3" id="applicationForm">
 
           <!-- CSRF Token -->
-          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
 
           <!-- Hidden Course Title Input -->
           <input type="hidden" id="hiddenCourseInput" name="course_name">
 
           <div class="col-md-6">
             <label for="inputName" class="form-label">FullName<span class="text-danger">*</span></label>
-            <input type="text" class="form-control" id="inputName">
+            <input type="text" class="form-control" id="inputName" name="full_name" required>
           </div>
           <div class="col-md-6">
             <label for="inputEmail" class="form-label">Email<span class="text-danger">*</span></label>
-            <input type="email" class="form-control" id="inputEmail">
+            <input type="email" class="form-control" id="inputEmail" name="email" required>
           </div>
           <div class="col-md-12">
             <label for="inputCourse" class="form-label">Course<span class="text-danger">*</span></label>
@@ -495,27 +480,49 @@
           </div>-->
           <div class="col-md-6">
             <label for="inputPhone" class="form-label">Phone<span class="text-danger">*</span></label>
-            <input type="tel" class="form-control" id="inputPhone">
+            <input type="tel" class="form-control" id="inputPhone" name="phone" required>
           </div>
           <div class="col-md-6">
             <label for="inputState" class="form-label">State of Residence<span class="text-danger">*</span></label>
-            <input type="text" class="form-control" id="inputState">
+            <input type="text" class="form-control" id="inputState" name="state" required>
+          </div>
+          <div class="col-md-12">
+            <label for="inputAddress" class="form-label">Address<span class="text-danger">*</span></label>
+            <textarea style="resize: none;" class="form-control" id="inputAddress" name="address" rows="2" required></textarea>
           </div>
           <div class="col-md-12">
             <label for="inputQualification" class="form-label">Highest Qualification/Discipline</label>
-            <input type="text" class="form-control" id="inputQualification" placeholder="e.g., Bachelor's Degree">
+            <input type="text" class="form-control" id="inputQualification" name="qualification" placeholder="e.g., Bachelor's Degree">
           </div>
+          <fieldset class="col-md-12">
+            <legend style="font-size: 17px">How do you plan/intend to attend the program?<span class="text-danger">*</span></legend>
+            <div class="d-flex gap-3">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="attendance_mode" id="attendance1" value="Onsite" checked>
+                <label class="form-check-label" for="attendance1">
+                  Onsite
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="attendance_mode" id="attendance2" value="Online">
+                <label class="form-check-label" for="attendance2">
+                  Online
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
           <fieldset class="col-md-12">
             <legend style="font-size: 17px">Do you have any prior exposure to the related field?</legend>
             <div class="d-flex gap-3">
               <div class="form-check">
-                <input class="form-check-input" type="radio" name="gridRadios" id="exposure1" value="option1" checked>
+                <input class="form-check-input" type="radio" name="prior_exposure" id="exposure1" value="Yes" checked>
                 <label class="form-check-label" for="exposure1">
                   Yes
                 </label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="radio" name="gridRadios" id="exposure2" value="option2">
+                <input class="form-check-input" type="radio" name="prior_exposure" id="exposure2" value="No">
                 <label class="form-check-label" for="exposure2">
                   No
                 </label>
@@ -524,20 +531,20 @@
           </fieldset>
           <div class="col-md-12">
             <label for="inputIntention" class="form-label">What do you intend to do with the knowledge acquired at the end of this programme?</label>
-            <textarea style="resize: none;" class="form-control" id="inputIntention" rows="3" placeholder="Please describe your intentions..." ></textarea>
+            <textarea style="resize: none;" class="form-control" id="inputIntention" name="career_intention" rows="3" placeholder="Please describe your intentions..."></textarea>
           </div>
           <fieldset class="col-md-12">
             <legend style="font-size: 17px">If selected, will you be able to pay the <span id="tuitionAmountText" class="fw-bold">₦0</span> tuition fees?</legend>
             
             <div class="d-flex gap-3 mt-3">
               <div class="form-check">
-                <input class="form-check-input" type="radio" name="gridRadios" id="tuition1" value="option1" checked>
+                <input class="form-check-input" type="radio" name="tuition_payment" id="tuition1" value="Yes" checked>
                 <label class="form-check-label" for="tuition1">
                   Yes
                 </label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="radio" name="gridRadios" id="tuition2" value="option2">
+                <input class="form-check-input" type="radio" name="tuition_payment" id="tuition2" value="No">
                 <label class="form-check-label" for="tuition2">
                   No
                 </label>
@@ -548,7 +555,7 @@
       </div>
       <div class="modal-footer">
         <!--<button type="button" class="btn btn-primary">Submit</button>-->
-        <button type="submit" class="btn btn-warning w-100">Submit Application</button>
+        <button type="submit" form="applicationForm" class="btn btn-warning w-100">Submit Application</button>
       </div>
     </div>
   </div>
@@ -573,6 +580,16 @@
   </div>
 </div>
 
+<script>
+  const flashedMessages = {{ get_flashed_messages(with_categories=true) | tojson }};
+  if (flashedMessages && flashedMessages.length) {
+    flashedMessages.forEach(([category, message]) => {
+      if (message) {
+        window.alert(message);
+      }
+    });
+  }
+</script>
 <script src="{{ url_for('static', filename='assets/js/product.js') }}"></script>
 </body>
 </html>
