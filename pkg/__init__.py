@@ -2,12 +2,19 @@ import os
 import secrets
 from flask import Flask
 from flask_wtf.csrf import CSRFProtect
+from flask_limiter import Limiter
+from flask_limiter.util import get_remote_address
+from werkzeug.middleware.proxy_fix import ProxyFix
 # from flask_migrate import Migrate
 from pkg import config
 from flask_mail import Mail
 
 csrf = CSRFProtect()
 mail = Mail()
+limiter = Limiter(
+    key_func=get_remote_address,
+    default_limits=[],
+)
 
 
 def create_app():
@@ -46,8 +53,24 @@ def create_app():
     app.config['SESSION_COOKIE_HTTPONLY'] = True   # Flask's default; explicit here for clarity
     app.config['SESSION_COOKIE_SAMESITE'] = 'Lax'  # Flask defaults this to None (unset) — this line is a real change, not just documentation
 
+    app.config['RATELIMIT_STORAGE_URI'] = os.environ.get(
+        'RATELIMIT_STORAGE_URI',
+        'memory://',
+    )
+
+    if os.environ.get('TRUST_PROXY', 'false').lower() in ('1', 'true', 'yes'):
+        app.wsgi_app = ProxyFix(
+            app.wsgi_app,
+            x_for=1,
+            x_proto=1,
+            x_host=0,
+            x_port=0,
+            x_prefix=0,
+        )
+
     csrf.init_app(app)
     mail.init_app(app)
+    limiter.init_app(app)
 
     return app
 

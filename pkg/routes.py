@@ -4,7 +4,7 @@ from flask_mail import Mail, Message
 from .form import RegistrationForm
 
 # Import your Flask app, CSRF instance, and Mail instance from pkg
-from pkg import app, csrf, mail
+from pkg import app, csrf, mail, limiter
 
 # Email Server Configuration — credentials come ONLY from the environment.
 # Do not hardcode a real email/app-password here, even as a "default":
@@ -42,6 +42,7 @@ def courses():
 
 
 @app.route('/register', methods=['POST'])
+@limiter.limit("5 per hour")
 def register():
     form = RegistrationForm()
 
@@ -151,6 +152,11 @@ def method_not_allowed(e):
 @app.errorhandler(500)
 def internal_server_error(e):
     return render_template("errors/500.html"), 500
+
+
+@app.errorhandler(429)
+def too_many_requests(e):
+    return ("Too Many Requests. Please wait before submitting again.", 429)
 
 
 @app.route('/robots.txt')
