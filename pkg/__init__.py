@@ -19,7 +19,14 @@ limiter = Limiter(
 
 def create_app():
 
-    app = Flask(__name__, instance_relative_config=True)
+    package_root = os.path.dirname(os.path.abspath(__file__))
+    app = Flask(
+        __name__,
+        static_folder=os.path.join(package_root, 'static'),
+        static_url_path='/static',
+        template_folder=os.path.join(package_root, 'templates'),
+        instance_relative_config=True,
+    )
     app.config.from_pyfile('config.py', silent=True)
 
     # SECRET_KEY: never hardcode a real value here — it signs session
