@@ -6,12 +6,24 @@
   },
   "rewrites": [
     {
-      "source": "/static/(.*)",
-      "destination": "/api/index"
+      "source": "/",
+      "destination": "/api/index?__vercel_path=/"
     },
     {
-      "source": "/(.*)",
-      "destination": "/api/index"
+      "source": "/courses/",
+      "destination": "/api/index?__vercel_path=/courses/"
+    },
+    {
+      "source": "/courses",
+      "destination": "/api/index?__vercel_path=/courses"
+    },
+    {
+      "source": "/register",
+      "destination": "/api/index?__vercel_path=/register"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/api/index?__vercel_path=/robots.txt"
     }
   ]
 }

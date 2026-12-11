@@ -1,0 +1,340 @@
+:root {
+  --background-color: #040000; /* Background color for the entire website, including individual sections */
+  --default-color: #f8f8f8; /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #ffffff; /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #e59d02; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --surface-color: #191919; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+      --navy: #0b1a35;
+      --navy-mid: #122040;
+      --accent: #e8a020;
+      --accent-light: #f5c05a;
+      --white: #ffffff;
+      --off-white: #f5f6fa;
+      --muted: #8a97b0;
+      --card-bg: #ffffff;
+      --radius: 16px;
+    }
+ 
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+.intro-text{
+      text-align: center;
+}
+.intro-text h2 {
+      font-weight: 700;
+      position: relative;
+      display: inline-block;
+      margin-bottom: 44px;
+    }
+
+.intro-text h2::before {
+      content: '';
+      position: absolute;
+      left: 50%; bottom: -14px;
+      width: 15%; height: 4px;
+      background: var(--accent);
+      border-radius: 4px;
+      transform: translateX(-50%);
+    }
+
+.intro-text h2::after {
+      content: '';
+      position: absolute;
+      left: 50%; bottom: -6px;
+      width: 30%; height: 4px;
+      background: var(--accent);
+      border-radius: 4px;
+      transform: translateX(-50%);
+    }
+
+.intro-text p{
+      /* color: var(--muted); */
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 80%;
+      margin: 0 auto 48px auto;
+    }
+
+.training-info h4{
+      color: var(--accent);
+      font-weight: 700;
+}
+
+.training-info p, ul>li, ol>li{
+      font-size: 1rem;
+      line-height: 1.7;
+      margin: 0 auto 20px auto;
+}
+
+.training-info ul>li span{
+  color: var(--accent-light);
+  font-weight: 500;
+  
+}
+.products-hero {
+      background: var(--surface-color);
+      /* color: var(--white); */
+      margin: 80px auto;
+      border-radius: 20px;
+      padding: 60px 40px;
+    }
+
+.centered-left-content {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+.centered-left-content ol,
+.centered-left-content ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      list-style-position: inside;
+    }
+
+.centered-left-content li {
+      margin-bottom: 0.85rem;
+    }
+
+.product-tag {
+      display: inline-block;
+      background: rgba(232,160,32,0.15);
+      color: var(--accent);
+      font-family: 'Syne', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(232,160,32,0.3);
+    }
+
+    .product-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .product-label .dot {
+      width: 10px; height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .product-label span {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .product-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .product-sub {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 48px;
+    }
+
+    .feature-item .feature-number {
+      /* display: inline-flex; */
+      /* align-items: center; */
+      /* justify-content: center; */
+      /* margin: 0 auto 16px; */
+      /* padding: 8px 14px; */
+      /* border-radius: 999px; */
+      /* background: rgba(232,160,32,0.12); */
+      color: var(--accent) !important;
+      font-size: 2.02rem !important;
+      font-weight: 800;
+      /* letter-spacing: 0.04em; */
+      /* box-shadow: inset 0 0 0 1px rgba(232,160,32,0.2); */
+    }
+
+    .price-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid rgba(232,160,32,0.25);
+      border-radius: 12px;
+      background: rgba(232,160,32,0.08);
+      margin-bottom: 1rem;
+    }
+
+    .price-summary-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #f8d27a;
+    }
+
+    .price-summary-value {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+  .workspace-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .workspace-visual {
+      position: relative;
+    }
+
+    @media (max-width: 767px) {
+      .workspace-visual {
+        display: none;
+      }
+
+      .workspace-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .workspace-info {
+        width: 100%;
+      }
+    }
+    .workspace-img-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: var(--navy-mid);
+      position: relative;
+    }
+    .workspace-img-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      opacity: 0.85;
+    }
+
+    .ws-badge {
+      position: absolute;
+      bottom: -20px; right: -20px;
+      background: var(--accent);
+      border-radius: 14px;
+      padding: 20px 24px;
+      box-shadow: 0 8px 32px rgba(232,160,32,0.35);
+    }
+    .ws-badge .big { 
+      font-family: 'Syne', sans-serif; 
+      font-size: 2rem; 
+      font-weight: 800; 
+      color: var(--navy); 
+      display: block; 
+      line-height: 1;
+    }
+    .ws-badge .small { font-size: 0.8rem; color: var(--navy); font-weight: 500; opacity: 0.75; }
+ 
+    .workspace-info { padding-top: 20px; }
+    .ws-perks {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .perk-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      /* background: transparent; */
+      background-color: var(--surface-color);
+      padding: 16px 20px;
+      border-radius: 12px;
+      /* border: 1.5px solid #e8ecf4; */
+    }
+    .perk-icon {
+      width: 38px; height: 38px;
+      background: rgba(232,160,32,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .perk-text h5 {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+    .perk-text p { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
+
+    /* Accordion background overrides */
+    .accordion .accordion-item {
+      background-color: #e89f20a6 !important;
+      border: none !important;
+      border-radius: 16px !important;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+
+    .accordion .accordion-button {
+      background-color: #e89f20a6 !important;
+      color: var(--off-white) !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    .accordion .accordion-button:not(.collapsed) {
+      background-color: rgba(232, 160, 32, 0.18) !important;
+      color: var(--off-white) !important;
+    }
+
+    .accordion .accordion-button::after {
+      filter: brightness(0.95);
+    }
+
+    .accordion .accordion-body {
+      background-color: rgba(232, 160, 32, 0.18) !important;
+      color: var(--off-white) !important;
+    }
+
+    @media (min-width: 992px) {
+      .modal-dialog.modal-dialog-centered.modal-lg {
+        max-width: 920px;
+      }
+
+      #curriculumModal .modal-content {
+        padding: 1.5rem;
+      }
+
+      #curriculumModal .modal-title {
+        font-size: clamp(2rem, 2vw, 2.4rem);
+      }
+
+      #curriculumModal .modal-body,
+      #curriculumModal .accordion-button,
+      #curriculumModal .accordion-body {
+        font-size: 1.25rem;
+      }
+
+      #curriculumModal .accordion-button {
+        padding: 1.1rem 1.4rem;
+      }
+
+      #curriculumModal .accordion-body {
+        padding: 1.25rem 1.4rem;
+      }
+    }
+
+

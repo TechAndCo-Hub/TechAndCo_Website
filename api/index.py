@@ -1,6 +1,7 @@
 import os
 import sys
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode
 
 project_root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, os.fspath(project_root))
@@ -12,14 +13,16 @@ class VercelPathMiddleware:
         self.flask_app = flask_app
 
     def __call__(self, environ, start_response):
-        path_info = environ.get("PATH_INFO", "")
-        for function_prefix in ("/api/index.py", "/api/index"):
-            if path_info == function_prefix:
-                environ["PATH_INFO"] = "/"
-                break
-            if path_info.startswith(function_prefix + "/"):
-                environ["PATH_INFO"] = path_info[len(function_prefix):]
-                break
+        query = parse_qsl(environ.get("QUERY_STRING", ""), keep_blank_values=True)
+        original_path = next(
+            (value for key, value in query if key == "__vercel_path"),
+            None,
+        )
+        if original_path is not None:
+            environ["PATH_INFO"] = original_path
+            environ["QUERY_STRING"] = urlencode(
+                [(key, value) for key, value in query if key != "__vercel_path"]
+            )
 
         script_name = environ.get("SCRIPT_NAME", "")
         for function_prefix in ("/api/index.py", "/api/index"):
