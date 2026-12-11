@@ -1,4 +1,12 @@
 {
+  "functions": {
+    "api/index.py": {
+      "includeFiles": [
+        "pkg/static/**",
+        "pkg/templates/**"
+      ]
+    }
+  },
   "rewrites": [
     {
       "source": "/static/(.*)",
